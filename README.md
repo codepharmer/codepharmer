@@ -2,7 +2,7 @@
 
 👀 I’m interested in most things related to math and cs
 
-📫 https://hire-nw.com for more info
+📫 https://nosson.ai/ for more info
 
 <!---
 codepharmer/codepharmer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
